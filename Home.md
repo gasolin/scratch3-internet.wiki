@@ -14,7 +14,11 @@ To start,
 4. start the scratch 3 with command `npm setup && npm start`. 
 5. You can open scratch 3 site in browser with `http://localhost:8601/`
 
-To create a extension, refer https://github.com/LLK/scratch-vm/blob/develop/docs/extensions.md
+To create a extension
 1. go `scratch-vm/src/extensions/` and create a extension folder named `scratch3_[name]`.
 2. edit `scratch-vm/src/extension-support/extension-manager.js` to require the extension.
 3. edit `scratch-gui/src/lib/libraries/extensions/index.jsx` to define your extension card.
+
+# References
+- official doc https://github.com/LLK/scratch-vm/blob/develop/docs/extensions.md
+- https://medium.com/@hiroyuki.osaki/how-to-develop-your-own-block-for-scratch-3-0-1b5892026421
